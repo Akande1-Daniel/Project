@@ -1,0 +1,85 @@
+body {
+  background: pink;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120vh;
+}
+
+
+
+.container {
+  text-align: center;
+}
+
+/*styling the title */
+.valcard{
+    color:#ff1e4d;
+   font-size: 30px;
+   margin-top: 5px;
+   margin-bottom: 5px;
+   font-weight: 500;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+/* Envelope */
+.envelope {
+  width: 300px;
+  height: 200px;
+  background: #ff4d6d;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* Lid */
+.lid {
+  width: 100%;
+  height: 100%;
+  background: #ff1e4d;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: top;
+  transition: transform 1s;
+  z-index: 3;
+}
+
+/* Letter */
+.letter {
+  background: white;
+  width: 95%;
+  height: 100%;
+  margin: auto;
+  margin-top: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  position: relative;
+  top: 300px;
+  transition: top 1s;
+  z-index: 2;
+}
+
+/* Open animation */
+.envelope.open .lid {
+  transform: rotateX(180deg);
+}
+
+.envelope.open .letter {
+  top: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ff1e4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #cc0033;
+}
